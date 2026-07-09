@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "360962300271",
+    "project_id": "sneakersfreshkicks",
+    "storage_bucket": "sneakersfreshkicks.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360962300271:android:79bbeb4f587fdd526bf09a",
+        "android_client_info": {
+          "package_name": "com.example.sneakers_ke"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "360962300271-1runev12oksios7naqf2t52gbcdq50h8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sneakers_ke",
+            "certificate_hash": "d65122eb2abef781b7a6abd128344d4277be683b"
+          }
+        },
+        {
+          "client_id": "360962300271-qmdpl1sf1h0inl8pkbi32bfjjv9kj5qh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgWF8ZQFuPPKq5Z6apfyRsMSp6voxxs6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "360962300271-qmdpl1sf1h0inl8pkbi32bfjjv9kj5qh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "360962300271-vo94hkne2008uvk10q9k254m6idup5qe.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.sneakersKe"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
